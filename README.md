@@ -1,3 +1,15 @@
+> **Live endpoint (verified 2026-11-15)**
+> `https://mavis-data-apis.app.workbuddy.host/mcp?sharecode=TF7LS6GEHI`
+>
+> Same server build (`bridge-watch/0.3.1`), 7 tools, x402 `exact` on `eip155:8453`, payTo `0x381cdbb...2c2`.
+> Acceptance gate on 2026-11-15: **10 PASS / 0 FAIL** (DNS, TCP 443, `/statusz`, free-tier shape, `/agents.json`,
+> MCP `initialize`, `tools/list` = 7 tools, unpaid `/v1/*` -> HTTP 402 + payTo, `/openapi.json` paid-op schemas, USDC balanceOf).
+> The unpaid 402 body carries a V2-only `accepts[0]` (`amount`, no legacy `maxAmountRequired`), so strict facilitators accept it.
+>
+> The canonical domain `agentsapi.top` is **offline** (host unreachable since 2026-10-16); URLs below that use it are kept
+> for when it returns. The hosted endpoint is link-scoped: **keep the `sharecode` query parameter on every request**,
+> otherwise the platform returns 403 (error page title: "链接不完整").
+
 # bridge-watch-mcp
 
 Zero-dependency **MCP stdio bridge** for the [Bridge Watch](https://agentsapi.top) server:
