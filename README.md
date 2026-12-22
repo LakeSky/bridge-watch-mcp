@@ -11,6 +11,8 @@
 > otherwise the platform returns 403 (error page title: "链接不完整").
 
 # bridge-watch-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lakesky-bridge-watch-mcp-066fc39d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lakesky-bridge-watch-mcp-066fc39d)
+
 
 Zero-dependency **MCP stdio bridge** for the [Bridge Watch](https://agentsapi.top) server:
 104,209 on-chain address labels (Base / Ethereum), funding-cluster and CCTP tracing,
